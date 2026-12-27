@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="636" viewBox="0 0 900 636" role="img" aria-labelledby="title description">
+<title id="title">Wordplay’s 36 editing patterns</title>
+<desc id="description">Each numbered slice represents one editing pattern. Staging instead of stating (5), Rhythm and syntax (6), Inflation and authority (7), Formatting (3), Leftovers from chat and drafting (4), Audience (1), Meaning and voice across a draft (10). Pattern 12 illustrates how context changes an edit. Cut “just” from an instruction when it adds nothing. Keep it in a reply when it signals timing.</desc>
+<rect x="0" y="0" width="900" height="636" rx="10" fill="#faf9f4"/>
+<path d="M0 436 H900 V626 Q900 636 890 636 H10 Q0 636 0 626Z" fill="#103c34"/>
+<g id="group-A"><title>Staging instead of stating</title>
+<path d="M225.79 18.02 A200 200 0 0 1 374.40 87.32 L369.86 91.24 A194 194 0 0 0 225.71 24.02 Z" fill="#116554"/>
+<g id="pattern-01">
+<path d="M225.83 27.02 A191 191 0 0 1 255.35 29.76 L246.71 80.02 A140 140 0 0 0 225.08 78.02 Z" fill="#cde9dc"/>
+<text x="237.42" y="58.13" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#116554">01</text>
+</g>
+<g id="pattern-02">
+<path d="M256.99 30.05 A191 191 0 0 1 287.54 38.24 L270.31 86.24 A140 140 0 0 0 247.91 80.23 Z" fill="#cde9dc"/>
+<text x="265.83" y="63.14" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#116554">02</text>
+</g>
+<g id="pattern-03">
+<path d="M289.11 38.81 A191 191 0 0 1 317.78 52.17 L292.47 96.45 A140 140 0 0 0 271.46 86.65 Z" fill="#cde9dc"/>
+<text x="292.94" y="73.01" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#116554">03</text>
+</g>
+<g id="pattern-04">
+<path d="M319.22 53.01 A191 191 0 0 1 345.13 71.15 L312.52 110.36 A140 140 0 0 0 293.53 97.06 Z" fill="#cde9dc"/>
+<text x="317.93" y="87.43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#116554">04</text>
+</g>
+<g id="pattern-05">
+<path d="M346.41 72.22 A191 191 0 0 1 367.48 93.07 L328.90 126.43 A140 140 0 0 0 313.46 111.15 Z" fill="#cde9dc"/>
+<text x="340.03" y="105.97" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#116554">05</text>
+</g>
+</g>
+<g id="group-B"><title>Rhythm and syntax</title>
+<path d="M377.99 91.59 A200 200 0 0 1 411.88 283.77 L406.21 281.80 A194 194 0 0 0 373.34 95.39 Z" fill="#2d5289"/>
+<g id="pattern-06">
+<path d="M371.12 97.41 A191 191 0 0 1 387.99 121.78 L343.94 147.47 A140 140 0 0 0 331.57 129.61 Z" fill="#dbe6f7"/>
+<text x="358.57" y="128.07" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2d5289">06</text>
+</g>
+<g id="pattern-07">
+<path d="M388.83 123.22 A191 191 0 0 1 402.19 151.89 L354.35 169.54 A140 140 0 0 0 344.55 148.53 Z" fill="#dbe6f7"/>
+<text x="372.99" y="153.06" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2d5289">07</text>
+</g>
+<g id="pattern-08">
+<path d="M402.76 153.46 A191 191 0 0 1 410.95 184.01 L360.77 193.09 A140 140 0 0 0 354.76 170.69 Z" fill="#dbe6f7"/>
+<text x="382.86" y="180.17" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2d5289">08</text>
+</g>
+<g id="pattern-09">
+<path d="M411.24 185.65 A191 191 0 0 1 414.00 217.17 L363.00 217.39 A140 140 0 0 0 360.98 194.29 Z" fill="#dbe6f7"/>
+<text x="387.87" y="208.58" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2d5289">09</text>
+</g>
+<g id="pattern-10">
+<path d="M414.00 218.83 A191 191 0 0 1 411.24 250.35 L360.98 241.71 A140 140 0 0 0 363.00 218.61 Z" fill="#dbe6f7"/>
+<text x="387.87" y="237.42" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2d5289">10</text>
+</g>
+<g id="pattern-11">
+<path d="M410.95 251.99 A191 191 0 0 1 403.43 280.66 L355.25 263.93 A140 140 0 0 0 360.77 242.91 Z" fill="#dbe6f7"/>
+<text x="382.86" y="265.83" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#2d5289">11</text>
+</g>
+</g>
+<g id="group-C"><title>Inflation and authority</title>
+<path d="M409.97 289.02 A200 200 0 0 1 225.79 417.98 L225.71 411.98 A194 194 0 0 0 404.36 286.89 Z" fill="#a23e1c"/>
+<g id="pattern-12">
+<path d="M401.49 285.98 A191 191 0 0 1 388.83 312.78 L344.55 287.47 A140 140 0 0 0 353.83 267.83 Z" fill="#a23e1c"/>
+<text x="372.99" y="292.94" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#fff">12</text>
+</g>
+<g id="pattern-13">
+<path d="M387.99 314.22 A191 191 0 0 1 369.85 340.13 L330.64 307.52 A140 140 0 0 0 343.94 288.53 Z" fill="#f9dfd0"/>
+<text x="358.57" y="317.93" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a23e1c">13</text>
+</g>
+<g id="pattern-14">
+<path d="M368.78 341.41 A191 191 0 0 1 346.41 363.78 L313.46 324.85 A140 140 0 0 0 329.85 308.46 Z" fill="#f9dfd0"/>
+<text x="340.03" y="340.03" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a23e1c">14</text>
+</g>
+<g id="pattern-15">
+<path d="M345.13 364.85 A191 191 0 0 1 319.22 382.99 L293.53 338.94 A140 140 0 0 0 312.52 325.64 Z" fill="#f9dfd0"/>
+<text x="317.93" y="358.57" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a23e1c">15</text>
+</g>
+<g id="pattern-16">
+<path d="M317.78 383.83 A191 191 0 0 1 289.11 397.19 L271.46 349.35 A140 140 0 0 0 292.47 339.55 Z" fill="#f9dfd0"/>
+<text x="292.94" y="372.99" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a23e1c">16</text>
+</g>
+<g id="pattern-17">
+<path d="M287.54 397.76 A191 191 0 0 1 256.99 405.95 L247.91 355.77 A140 140 0 0 0 270.31 349.76 Z" fill="#f9dfd0"/>
+<text x="265.83" y="382.86" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a23e1c">17</text>
+</g>
+<g id="pattern-18">
+<path d="M255.35 406.24 A191 191 0 0 1 225.83 408.98 L225.08 357.98 A140 140 0 0 0 246.71 355.98 Z" fill="#f9dfd0"/>
+<text x="237.42" y="387.87" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a23e1c">18</text>
+</g>
+</g>
+<g id="group-D"><title>Formatting</title>
+<path d="M220.21 417.98 A200 200 0 0 1 125.43 392.58 L128.36 387.35 A194 194 0 0 0 220.29 411.98 Z" fill="#72427d"/>
+<g id="pattern-19">
+<path d="M220.17 408.98 A191 191 0 0 1 190.65 406.24 L199.29 355.98 A140 140 0 0 0 220.92 357.98 Z" fill="#eee0f4"/>
+<text x="208.58" y="387.87" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#72427d">19</text>
+</g>
+<g id="pattern-20">
+<path d="M189.01 405.95 A191 191 0 0 1 158.46 397.76 L175.69 349.76 A140 140 0 0 0 198.09 355.77 Z" fill="#eee0f4"/>
+<text x="180.17" y="382.86" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#72427d">20</text>
+</g>
+<g id="pattern-21">
+<path d="M156.89 397.19 A191 191 0 0 1 129.96 384.81 L154.81 340.27 A140 140 0 0 0 174.54 349.35 Z" fill="#eee0f4"/>
+<text x="153.06" y="372.99" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#72427d">21</text>
+</g>
+</g>
+<g id="group-E"><title>Leftovers from chat and drafting</title>
+<path d="M120.59 389.79 A200 200 0 0 1 36.03 289.02 L41.64 286.89 A194 194 0 0 0 123.66 384.64 Z" fill="#825608"/>
+<g id="pattern-22">
+<path d="M125.06 381.98 A191 191 0 0 1 100.87 364.85 L133.48 325.64 A140 140 0 0 0 151.21 338.19 Z" fill="#f5e7b9"/>
+<text x="128.07" y="358.57" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#825608">22</text>
+</g>
+<g id="pattern-23">
+<path d="M99.59 363.78 A191 191 0 0 1 77.22 341.41 L116.15 308.46 A140 140 0 0 0 132.54 324.85 Z" fill="#f5e7b9"/>
+<text x="105.97" y="340.03" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#825608">23</text>
+</g>
+<g id="pattern-24">
+<path d="M76.15 340.13 A191 191 0 0 1 58.01 314.22 L102.06 288.53 A140 140 0 0 0 115.36 307.52 Z" fill="#f5e7b9"/>
+<text x="87.43" y="317.93" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#825608">24</text>
+</g>
+<g id="pattern-25">
+<path d="M57.17 312.78 A191 191 0 0 1 44.51 285.98 L92.17 267.83 A140 140 0 0 0 101.45 287.47 Z" fill="#f5e7b9"/>
+<text x="73.01" y="292.94" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#825608">25</text>
+</g>
+</g>
+<g id="group-F"><title>Audience</title>
+<path d="M34.12 283.77 A200 200 0 0 1 26.54 255.48 L32.44 254.35 A194 194 0 0 0 39.79 281.80 Z" fill="#92425b"/>
+<g id="pattern-26">
+<path d="M42.57 280.66 A191 191 0 0 1 35.41 253.95 L85.50 244.35 A140 140 0 0 0 90.75 263.93 Z" fill="#f5dce3"/>
+<text x="63.14" y="265.83" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#92425b">26</text>
+</g>
+</g>
+<g id="group-G"><title>Meaning and voice across a draft</title>
+<path d="M25.57 249.98 A200 200 0 0 1 220.21 18.02 L220.29 24.02 A194 194 0 0 0 31.50 249.02 Z" fill="#185b70"/>
+<g id="pattern-27">
+<path d="M34.43 248.37 A191 191 0 0 1 32.00 218.83 L83.00 218.61 A140 140 0 0 0 84.78 240.26 Z" fill="#d1e7eb"/>
+<text x="58.13" y="237.42" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">27</text>
+</g>
+<g id="pattern-28">
+<path d="M32.00 217.17 A191 191 0 0 1 34.76 185.65 L85.02 194.29 A140 140 0 0 0 83.00 217.39 Z" fill="#d1e7eb"/>
+<text x="58.13" y="208.58" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">28</text>
+</g>
+<g id="pattern-29">
+<path d="M35.05 184.01 A191 191 0 0 1 43.24 153.46 L91.24 170.69 A140 140 0 0 0 85.23 193.09 Z" fill="#d1e7eb"/>
+<text x="63.14" y="180.17" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">29</text>
+</g>
+<g id="pattern-30">
+<path d="M43.81 151.89 A191 191 0 0 1 57.17 123.22 L101.45 148.53 A140 140 0 0 0 91.65 169.54 Z" fill="#d1e7eb"/>
+<text x="73.01" y="153.06" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">30</text>
+</g>
+<g id="pattern-31">
+<path d="M58.01 121.78 A191 191 0 0 1 76.15 95.87 L115.36 128.48 A140 140 0 0 0 102.06 147.47 Z" fill="#d1e7eb"/>
+<text x="87.43" y="128.07" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">31</text>
+</g>
+<g id="pattern-32">
+<path d="M77.22 94.59 A191 191 0 0 1 99.59 72.22 L132.54 111.15 A140 140 0 0 0 116.15 127.54 Z" fill="#d1e7eb"/>
+<text x="105.97" y="105.97" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">32</text>
+</g>
+<g id="pattern-33">
+<path d="M100.87 71.15 A191 191 0 0 1 126.78 53.01 L152.47 97.06 A140 140 0 0 0 133.48 110.36 Z" fill="#d1e7eb"/>
+<text x="128.07" y="87.43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">33</text>
+</g>
+<g id="pattern-34">
+<path d="M128.22 52.17 A191 191 0 0 1 156.89 38.81 L174.54 86.65 A140 140 0 0 0 153.53 96.45 Z" fill="#d1e7eb"/>
+<text x="153.06" y="73.01" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">34</text>
+</g>
+<g id="pattern-35">
+<path d="M158.46 38.24 A191 191 0 0 1 189.01 30.05 L198.09 80.23 A140 140 0 0 0 175.69 86.24 Z" fill="#d1e7eb"/>
+<text x="180.17" y="63.14" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">35</text>
+</g>
+<g id="pattern-36">
+<path d="M190.65 29.76 A191 191 0 0 1 220.17 27.02 L220.92 78.02 A140 140 0 0 0 199.29 80.02 Z" fill="#d1e7eb"/>
+<text x="208.58" y="58.13" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#185b70">36</text>
+</g>
+</g>
+<text x="223.00" y="226.00" font-family="Georgia, 'Times New Roman', serif" font-size="100" font-weight="400" text-anchor="middle" letter-spacing="-3" fill="#15382f">36</text>
+<text x="223.00" y="270.00" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#15382f">editing patterns</text>
+<path d="M194 288 q27 -4 58 -1" stroke="#147560" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<path d="M452 30 v31" stroke="#116554" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="464.00" y="43.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" fill="#116554">01–05</text>
+<text x="532.00" y="42.00" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" fill="#15382f">Staging instead of stating</text>
+<text x="532.00" y="63.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" fill="#435851">Does the opening earn its place?</text>
+<path d="M452 88 v31" stroke="#2d5289" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="464.00" y="101.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" fill="#2d5289">06–11</text>
+<text x="532.00" y="100.00" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" fill="#15382f">Rhythm and syntax</text>
+<text x="532.00" y="121.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" fill="#435851">Is the repetition deliberate?</text>
+<path d="M452 146 v31" stroke="#a23e1c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="464.00" y="159.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" fill="#a23e1c">12–18</text>
+<text x="532.00" y="158.00" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" fill="#15382f">Inflation and authority</text>
+<text x="532.00" y="179.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" fill="#435851">What can the evidence actually support?</text>
+<path d="M452 204 v31" stroke="#72427d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="464.00" y="217.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" fill="#72427d">19–21</text>
+<text x="532.00" y="216.00" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" fill="#15382f">Formatting</text>
+<text x="532.00" y="237.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" fill="#435851">Does the emphasis help the reader?</text>
+<path d="M452 262 v31" stroke="#825608" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="464.00" y="275.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" fill="#825608">22–25</text>
+<text x="532.00" y="274.00" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" fill="#15382f">Leftovers from chat and drafting</text>
+<text x="532.00" y="295.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" fill="#435851">Did a note to the writer slip into the copy?</text>
+<path d="M452 320 v31" stroke="#92425b" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="464.00" y="333.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" fill="#92425b">26</text>
+<text x="532.00" y="332.00" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" fill="#15382f">Audience</text>
+<text x="532.00" y="353.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" fill="#435851">What does the reader already know?</text>
+<path d="M452 378 v31" stroke="#185b70" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="464.00" y="391.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0" fill="#185b70">27–36</text>
+<text x="532.00" y="390.00" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0" fill="#15382f">Meaning and voice across a draft</text>
+<text x="532.00" y="411.00" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0" fill="#435851">Did a promise or a point of view change?</text>
+<text x="34.00" y="475.00" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#ffc3a6">PATTERN 12</text>
+<text x="175.00" y="477.00" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#fff">When does “just” matter?</text>
+<path d="M34 496 H866" stroke="#477369" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M445 517 V609" stroke="#477369" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="34.00" y="536.00" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#ffc3a6">CUT</text>
+<text x="34.00" y="571.00" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#fff" textLength="174" lengthAdjust="spacingAndGlyphs">Just click Save.</text>
+<text x="34.00" y="607.00" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" fill="#daeee7">The action is clear without it.</text>
+<path d="M32 565 Q55 561 85 563" stroke="#ff9e79" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<text x="477.00" y="536.00" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#9fecd1">KEEP</text>
+<text x="477.00" y="571.00" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#fff" textLength="270" lengthAdjust="spacingAndGlyphs">I just got your message.</text>
+<text x="477.00" y="607.00" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" fill="#daeee7">It tells us when the message arrived.</text>
+<path d="M493 581 Q513 577 536 580" stroke="#89e5c1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

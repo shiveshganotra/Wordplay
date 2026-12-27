@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wordplay"
+  short_description: "Edit for clarity while keeping your voice and meaning"
+  default_prompt: "Use $wordplay to edit this draft while preserving my voice and the facts."

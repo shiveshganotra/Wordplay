@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="362" viewBox="0 0 900 362" role="img" aria-labelledby="title description">
+  <title id="title">How Wordplay edits a team update</title>
+  <desc id="description">Cut the opening sentence. Use aiming for a tentative date. Keep Legal’s approval as a condition. The result is “We’re aiming to launch on Friday if Legal signs off.”</desc>
+  <rect width="900" height="362" rx="10" fill="#f8f7f2"/>
+  <path d="M0 238H900V352Q900 362 890 362H10Q0 362 0 352Z" fill="#103c34"/>
+  <path d="M36 58H864" stroke="#ced3cc"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.7" fill="#526259">
+    <text x="36" y="39">BEFORE</text>
+    <text x="632" y="39">EDITING NOTES</text>
+    <text x="36" y="277" fill="#a5e5ce">AFTER</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#192f28">
+    <text x="36" y="101" textLength="365" lengthAdjust="spacingAndGlyphs">I wanted to share a quick update.</text>
+    <text x="36" y="153" textLength="474" lengthAdjust="spacingAndGlyphs">We are currently targeting a Friday launch,</text>
+    <text x="36" y="205" textLength="417" lengthAdjust="spacingAndGlyphs">contingent upon approval from Legal.</text>
+    <text x="36" y="325" font-size="31" fill="#ffffff" textLength="695" lengthAdjust="spacingAndGlyphs">We’re aiming to launch on Friday if Legal signs off.</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#b44423">
+      <path d="M32 95Q214 89 405 94" stroke-width="2.7"/>
+      <path d="M424 94Q516 83 608 94M597 86L609 94L596 100" stroke-width="2"/>
+    </g>
+    <g stroke="#315ea5">
+      <path d="M119 161Q218 165 325 159" stroke-width="2.8"/>
+      <path d="M529 146Q568 142 608 146M597 138L609 146L596 152" stroke-width="2"/>
+    </g>
+    <g stroke="#087460">
+      <path d="M36 214Q264 212 452 214M39 218Q132 216 201 218" stroke-width="2.4"/>
+      <path d="M473 197Q533 205 608 196M596 190L609 196L598 204" stroke-width="2"/>
+    </g>
+    <path d="M123 336Q164 331 217 334" stroke="#98c8ff" stroke-width="3"/>
+    <path d="M500 334Q612 331 728 334M500 339Q516 338 540 339" stroke="#79dcba" stroke-width="3"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">
+    <text x="632" y="100" fill="#9e391e">Cut the filler</text>
+    <text x="632" y="152" fill="#284f91">Use plainer words</text>
+    <text x="632" y="204" fill="#096451">Keep the condition</text>
+  </g>
+</svg>
